@@ -8,7 +8,6 @@ public class AgenticAiApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(AgenticAiApplication.class, args);
-		System.out.println("Welcome");
 	}
 
 }
